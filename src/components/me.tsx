@@ -1,3 +1,4 @@
+import { colors } from '@stylex/colors.stylex.ts';
 import * as stylex from '@stylexjs/stylex';
 import Image from 'next/image';
 import type { FunctionComponent } from 'react';
@@ -8,6 +9,7 @@ const styles = stylex.create({
     aspectRatio: '1/1',
     height: '100vh',
     maxHeight: '14ch',
+    backgroundColor: colors.text,
   },
 });
 
