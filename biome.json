@@ -42,6 +42,17 @@
           },
           "level": "error"
         },
+        "useComponentExportOnlyModules": {
+          "level": "warn",
+          "options": {
+            "allowExportNames": [
+              "metadata",
+              "generateMetadata",
+              "viewport",
+              "generateViewport"
+            ]
+          }
+        },
         "useForOf": "error",
         "useFragmentSyntax": "error",
         "useSelfClosingElements": "error",
