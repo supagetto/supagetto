@@ -20,7 +20,13 @@ type Props = {
 export const Me: FunctionComponent<Props> = ({ style }) => {
   return (
     <div {...stylex.props(styles.base, style)}>
-      <Image src='/images/me.png' fill={true} unoptimized={true} alt='me' />
+      <Image
+        src='/images/me.png'
+        fill={true}
+        unoptimized={true}
+        loading='eager'
+        alt='me'
+      />
     </div>
   );
 };
