@@ -2,6 +2,7 @@ import '@styles';
 
 import { breakpoints } from '@stylex/breakpoints.stylex.ts';
 import * as stylex from '@stylexjs/stylex';
+import type { Metadata } from 'next';
 import type { PropsWithChildren } from 'react';
 import { colors } from '../stylex/consts/colors.stylex';
 import { miscs } from '../stylex/consts/miscs.stylex';
@@ -27,6 +28,10 @@ const styles = stylex.create({
     overflowX: 'hidden',
   },
 });
+
+export const metadata: Metadata = {
+  title: 'supagetto',
+};
 
 export default ({ children }: PropsWithChildren) => {
   return (
