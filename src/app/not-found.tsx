@@ -14,7 +14,6 @@ const styles = stylex.create({
     overflow: 'hidden',
     border: 'var(--border-thickness) solid',
     borderColor: colors.text,
-    backgroundColor: colors.background,
     color: colors.text,
     fontWeight: 'bold',
   },
